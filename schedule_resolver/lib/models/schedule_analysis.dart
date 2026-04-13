@@ -11,4 +11,5 @@ class ScheduleAnalysis {
     required this.recommendedSchedule,
     required this.explanation,
 });
+
 }

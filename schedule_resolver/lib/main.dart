@@ -5,7 +5,8 @@ import 'providers/schedule_provider.dart';
 import 'services/ai_schedule_service.dart';
 import 'screens/dashboard_screen.dart';
 
-void main() {
+
+void main () {
   runApp(
     MultiProvider(
         providers: [
@@ -16,7 +17,6 @@ void main() {
     ),
   );
 }
-
 
 class ScheduleResolverApp extends StatelessWidget {
   const ScheduleResolverApp({super.key});
@@ -29,9 +29,8 @@ class ScheduleResolverApp extends StatelessWidget {
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
         useMaterial3: true,
         textTheme: GoogleFonts.interTextTheme(Theme.of(context).textTheme),
-    ),
-    home: const DashboardScreen()
+      ),
+      home: const DashboardScreen(),
     );
   }
-
 }
